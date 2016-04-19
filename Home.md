@@ -1,5 +1,16 @@
-Welcome to the facialKeypointsDetection wiki!
-
 To do's!
 
-Learn how to push python from PyCharm to github!!!!
+Learning rate / momentum
+
+Data augmentation
+- flip test
+- grayscale histogram
+
+Pre-trained net
+
+Tensorboard
+
+Pickle
+
+Upgrade PyCharm to 2016.1
+
