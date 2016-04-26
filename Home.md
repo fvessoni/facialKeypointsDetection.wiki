@@ -5,6 +5,11 @@ Learning rate / momentum
 Data augmentation
 - flip test
 - grayscale histogram
+- blur
+
+Filter
+- Viola-Jones
+- Masks
 
 Pre-trained net
 
